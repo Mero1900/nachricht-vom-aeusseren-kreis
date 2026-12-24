@@ -1,5 +1,8 @@
+
 {
-     "kuenstler": [],
-     "termine": [],
-     "sets": []
-   }
+  "kuenstler": [
+    { "name": "Daniel.P", "info": "House Music" }
+  ],
+  "termine": [],
+  "sets": []
+}
