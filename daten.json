@@ -1,9 +1,1 @@
-{
-  "version": "1.2.3",
-  "kuenstler": [
-    { "name": "Daniel.P", "info": "House Music" },
-    { "name": "Papa_Liv", "info": "House Music" }
-  ],
-  "termine": [],
-  "sets": []
-}
+{"version": "1.2.4", "kuenstler": [{"name": "Daniel.P", "info": "House Music"}, {"name": "Papa_Liv", "info": "House Music"}], "termine": [], "sets": []}
