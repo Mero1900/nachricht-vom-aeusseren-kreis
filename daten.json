@@ -1,5 +1,5 @@
 {
-  "version": "1.3.22",
+  "version": "1.3.23",
   "kuenstler": [
     {
       "name": "Daniel.P",
@@ -21,5 +21,6 @@
       "titel": "Daniel P auf Mixcloud",
       "link": "https://www.mixcloud.com/merowingerdp/"
     }
-  ]
+  ],
+  "gruss": "Wir wünschen euch einen guten Rutsch ins neue Jahr."
 }
